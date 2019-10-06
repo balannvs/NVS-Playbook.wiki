@@ -3,7 +3,7 @@ Playbook as defined by the Cambridge Dictionary is "a set of rules or suggestion
 So what does it cover? It will serve as a guide to 
 * Our [Philosphy](https://github.com/balannvs/NVS-Playbook/wiki/Our-Philosphy) for Software Development
 * The [Methodology](https://github.com/balannvs/NVS-Playbook/wiki/Our-Methodology) that we adopt
-* The various Phases of the typical software development lifecycle and process followed within that phase 
+* The various [Phases](https://github.com/balannvs/NVS-Playbook/wiki/Phases) of the typical software development lifecycle and process followed within that phase 
 * Our re-usable Assets - categories
 * The Gurus you should reach out to for help
 
